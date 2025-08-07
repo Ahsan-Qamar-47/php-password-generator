@@ -36,7 +36,7 @@ A simple yet effective **Password Generator** built using **HTML**, **CSS**, and
 ```
 password-generator/
 │
-├── index.html       # Frontend form UI
+├── index.php      # Frontend form UI
 ├── style.css        # CSS styling for the form and layout
 ├── generate.php     # PHP logic to generate the password
 ```
